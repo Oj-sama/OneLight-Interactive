@@ -1,9 +1,11 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ScrollToTop from "@/components/ScrollToTop";
 
 export default function PrivacyPolicy() {
   return (
     <main className="relative min-h-screen bg-slate-950 text-slate-300 selection:bg-cyan-500/30">
+      <ScrollToTop />
       {/* Subtle ambient gradient background for a clean reading experience */}
       <div className="fixed inset-0 z-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-slate-950" />
       
@@ -17,7 +19,7 @@ export default function PrivacyPolicy() {
               Privacy Policy
             </h1>
             <p className="text-sm uppercase tracking-[0.3em] text-cyan-400/80 md:text-base font-semibold">
-              Last updated: 04/30/2026
+              Last updated: 06/25/2026
             </p>
           </header>
 
@@ -63,7 +65,7 @@ export default function PrivacyPolicy() {
                 </h2>
                 <div className="space-y-8 text-base font-light leading-relaxed text-slate-300 md:text-lg">
                   <p>
-                    For the purposes of applicable data protection legislation, OneLight Interactive acts as the data controller where we determine how and why personal data is processed.
+                    OneLight Interactive acts as the <strong className="font-medium text-white">Data Controller</strong> responsible for the processing of your personal data — meaning we determine how and why your personal data is processed under applicable data protection legislation.
                   </p>
                   <p>
                     When we refer to “personal data”, we mean any information relating to an identifiable individual.
@@ -95,50 +97,43 @@ export default function PrivacyPolicy() {
                 </h2>
                 
                 <div className="mb-16">
-                  <h3 className="mb-8 text-2xl font-semibold text-white md:text-3xl">2.1 Game Data (Cleaning Simulator)</h3>
+                  <h3 className="mb-8 text-2xl font-semibold text-white md:text-3xl">2.1 Information You Provide</h3>
                   <div className="space-y-6 text-base font-light leading-relaxed text-slate-300 md:text-lg">
-                    <p>We do not collect or transmit personal data through the Game itself.</p>
-                    <p>All gameplay-related data (including progress, preferences, and settings):</p>
+                    <p>We collect limited personal data when you voluntarily provide it, including:</p>
                     <ul className="ml-4 space-y-4">
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">is stored locally on your device,</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">is encrypted in a binary format, and</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">is not accessible to us.</li>
-                    </ul>
-                    <p className="pt-4">We do not directly collect any:</p>
-                    <ul className="ml-4 space-y-4">
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-red-500/80">player identifiers,</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-red-500/80">IP addresses,</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-red-500/80">device information,</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-red-500/80">gameplay telemetry, or</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-red-500/80">analytics data through the Game.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-4 before:rounded-sm before:bg-cyan-500/60">contact information, such as your email address, when you contact us for support or feedback or subscribe to updates or newsletters;</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-4 before:rounded-sm before:bg-cyan-500/60">your name, message content, and any other information you voluntarily provide through communications with us.</li>
                     </ul>
                   </div>
                 </div>
 
                 <div className="mb-16">
-                  <h3 className="mb-8 text-2xl font-semibold text-white md:text-3xl">2.2 Information You Provide to Us</h3>
+                  <h3 className="mb-8 text-2xl font-semibold text-white md:text-3xl">2.2 Information Collected Automatically</h3>
                   <div className="space-y-6 text-base font-light leading-relaxed text-slate-300 md:text-lg">
-                    <p>We may collect limited personal data when you voluntarily provide it, including:</p>
+                    <p>We automatically collect certain data when you interact with the Game or our Services, including:</p>
                     <ul className="ml-4 space-y-4">
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-4 before:rounded-sm before:bg-cyan-500/60">your email address when subscribing to updates or newsletters;</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-4 before:rounded-sm before:bg-cyan-500/60">your name, email address, and message content when contacting us.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">your IP address;</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">device identifiers and hardware information (such as your VR headset model);</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">operating system and platform type (e.g., Meta Quest, SteamVR);</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">a platform account or player identifier and, where provided, your age category;</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">usage data, gameplay activity, session duration, and crash or diagnostic logs.</li>
                     </ul>
+                    <p>This information helps us understand how users interact with the Game and allows us to improve performance, stability, and the overall experience. We are responsible for the data we collect through these platform features and use it only as described in this Policy.</p>
                   </div>
                 </div>
 
                 <div>
                   <h3 className="mb-8 text-2xl font-semibold text-white md:text-3xl">2.3 Information from Third-Party Platforms</h3>
                   <div className="space-y-6 text-base font-light leading-relaxed text-slate-300 md:text-lg">
-                    <p>The Game may be distributed through third-party platforms such as Meta Quest, Steam, or other digital storefronts.</p>
-                    <p>These platforms may collect and process data about you independently. We may receive limited information from them, such as:</p>
+                    <p>The Game may be distributed through third-party platforms such as Meta, Steam, or other digital storefronts.</p>
+                    <p>These platforms may provide us with limited information, such as:</p>
                     <ul className="ml-4 space-y-4">
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rotate-45 before:bg-cyan-400">purchase confirmations or transaction status;</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rotate-45 before:bg-cyan-400">entitlement information (e.g., ownership of the Game);</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rotate-45 before:bg-cyan-400">anonymized or aggregated identifiers;</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rotate-45 before:bg-cyan-400">high-level usage or engagement metrics available through platform dashboards.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rotate-45 before:bg-cyan-400">purchase confirmation or transaction status;</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rotate-45 before:bg-cyan-400">entitlement status (e.g., ownership of the Game);</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rotate-45 before:bg-cyan-400">anonymized or aggregated identifiers.</li>
                     </ul>
                     <div className="mt-8 rounded-2xl bg-white/[0.02] border border-white/5 p-6 italic text-slate-400">
-                      <p>We do not control how these platforms collect or process your data. Their practices are governed by their own privacy policies.</p>
+                      <p>These platforms process data independently under their own privacy policies, and we do not control how they do so. Where data is provided to us or collected through platform features on our behalf, we take responsibility for it as described in this Policy.</p>
                     </div>
                   </div>
                 </div>
@@ -163,12 +158,13 @@ export default function PrivacyPolicy() {
                   </div>
 
                   <div>
-                    <h3 className="mb-6 text-2xl font-semibold text-white">3.2 Platform-Derived Information</h3>
-                    <p className="mb-6">Where limited information is received from third-party platforms, it may be used:</p>
+                    <h3 className="mb-6 text-2xl font-semibold text-white">3.2 Automatically Collected Information</h3>
+                    <p className="mb-6">The information we collect automatically (such as your IP address, device and hardware information, platform type, account or player identifier, age category, usage and gameplay activity, and crash or diagnostic logs) is used to:</p>
                     <ul className="ml-4 space-y-4">
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-sm before:bg-cyan-500">to confirm purchases or access rights;</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-sm before:bg-cyan-500">to understand general engagement trends;</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-sm before:bg-cyan-500">to support the operation and improvement of the Game.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-sm before:bg-cyan-500">verify that you own or are entitled to access the Game and confirm age-appropriate access;</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-sm before:bg-cyan-500">understand how players interact with the Game;</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-sm before:bg-cyan-500">improve performance, stability, and the overall experience; and</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-sm before:bg-cyan-500">diagnose technical problems, resolve crashes, and maintain the security and proper functioning of the Game and our Services.</li>
                     </ul>
                   </div>
 
@@ -219,7 +215,7 @@ export default function PrivacyPolicy() {
                     <h3 className="mb-6 text-2xl font-semibold text-white">4.3 Data Storage and Security</h3>
                     <div className="space-y-4 text-base font-light leading-relaxed text-slate-300 md:text-lg">
                       <p>Personal data is stored using secure third-party infrastructure, including Firebase (Google Cloud).</p>
-                      <p>We implement appropriate technical and organisational safeguards to protect personal data against unauthorised access, disclosure, or misuse.</p>
+                      <p>We implement appropriate technical and organisational safeguards to protect personal data against unauthorised access, loss, misuse, alteration, or disclosure. However, no method of electronic transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
                     </div>
                   </div>
 
@@ -228,7 +224,8 @@ export default function PrivacyPolicy() {
                     <p className="mb-6 text-base font-light leading-relaxed text-slate-300 md:text-lg">We retain personal data only for as long as necessary:</p>
                     <ul className="ml-4 space-y-4 text-base font-light leading-relaxed text-slate-300 md:text-lg">
                       <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-4 before:rounded-sm before:bg-slate-700"><strong className="text-white font-semibold">email subscription data</strong> is retained until you unsubscribe or request deletion;</li>
-                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-4 before:rounded-sm before:bg-slate-700"><strong className="text-white font-semibold">contact form data</strong> is retained only as long as necessary to respond and maintain appropriate records.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-4 before:rounded-sm before:bg-slate-700"><strong className="text-white font-semibold">contact form data</strong> is retained only as long as necessary to respond and maintain appropriate records;</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-4 before:rounded-sm before:bg-slate-700"><strong className="text-white font-semibold">automatically collected information</strong> (such as device, usage, and diagnostic data) is retained only as long as necessary to operate, secure, and improve the Game, or until you request its deletion.</li>
                     </ul>
                   </div>
 
@@ -248,8 +245,8 @@ export default function PrivacyPolicy() {
                 <div className="space-y-16 text-base font-light leading-relaxed text-slate-300 md:text-lg">
                   <div>
                     <h3 className="mb-6 text-2xl font-semibold text-white">5.1 Third-Party Platforms</h3>
-                    <p className="mb-4">Third-party platforms such as Meta Quest or Steam may collect and process personal data independently when you access or purchase the Game.</p>
-                    <p className="font-medium text-slate-400">We do not control these platforms and are not responsible for their data practices.</p>
+                    <p className="mb-4">Third-party platforms such as Meta, Steam, or other digital storefronts may collect and process personal data independently when you access or purchase the Game.</p>
+                    <p className="font-medium text-slate-400">Where these platforms collect data through features used by the Game on our behalf, we take responsibility for that data as described in this Policy. Each platform also acts as a separate, independent controller for the data it processes for its own purposes, under its own privacy policy.</p>
                   </div>
 
                   <div>
@@ -288,12 +285,21 @@ export default function PrivacyPolicy() {
                   </div>
 
                   <div>
-                    <h3 className="mb-6 text-2xl font-semibold text-white">6.2 Changes to this Policy</h3>
+                    <h3 className="mb-6 text-2xl font-semibold text-white">6.2 How to Request Data Deletion</h3>
+                    <p className="mb-6">You can request deletion of any data we hold about you — including information we collect automatically (such as your account identifier and device data), newsletter subscriptions, and contact form submissions — at any time.</p>
+                    <ul className="ml-4 space-y-4">
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">Email us at <a href="mailto:admin@onelightinteractive.com" className="text-cyan-400 transition hover:text-cyan-300">admin@onelightinteractive.com</a> with the subject <strong className="font-medium text-white">&ldquo;Data Deletion Request&rdquo;</strong>. We will action your request within 30 days.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">You can also review and manage data held by the platform you use (such as Meta or Steam) through that platform&apos;s account settings.</li>
+                    </ul>
+                  </div>
+
+                  <div>
+                    <h3 className="mb-6 text-2xl font-semibold text-white">6.3 Changes to this Policy</h3>
                     <p>We may update this Privacy Policy from time to time. Updates will be posted with a revised “Last updated” date.</p>
                   </div>
 
                   <div className="rounded-[32px] border border-white/10 bg-slate-900/50 p-8 shadow-2xl md:p-14">
-                    <h3 className="brand-font mb-6 text-3xl font-bold text-white md:text-4xl">6.3 Contact Us</h3>
+                    <h3 className="brand-font mb-6 text-3xl font-bold text-white md:text-4xl">6.4 Contact Us</h3>
                     <p className="mb-8">If you have any questions or requests regarding this Privacy Policy, you can contact us at:</p>
                     <a href="mailto:admin@onelightinteractive.com" className="group flex flex-wrap items-center gap-4 text-xl font-medium text-cyan-400 transition hover:text-cyan-300 md:text-2xl">
                       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="h-8 w-8 md:h-10 md:w-10">
