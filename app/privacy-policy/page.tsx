@@ -1,10 +1,17 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 
+export const metadata: Metadata = {
+  title: "Privacy Policy | OneLight Interactive",
+  description:
+    "How OneLight Interactive handles personal data for Cleaning Simulator, our website, newsletter and contact form.",
+};
+
 export default function PrivacyPolicy() {
   return (
-    <main className="relative min-h-screen bg-slate-950 text-slate-300 selection:bg-cyan-500/30">
+    <main className="selectable relative min-h-screen bg-slate-950 text-slate-300 selection:bg-cyan-500/30">
       <ScrollToTop />
       {/* Subtle ambient gradient background for a clean reading experience */}
       <div className="fixed inset-0 z-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-slate-950" />
@@ -19,7 +26,7 @@ export default function PrivacyPolicy() {
               Privacy Policy
             </h1>
             <p className="text-sm uppercase tracking-[0.3em] text-cyan-400/80 md:text-base font-semibold">
-              Last updated: 06/25/2026
+              Last updated: 11/27/2026
             </p>
           </header>
 
@@ -28,10 +35,10 @@ export default function PrivacyPolicy() {
             {/* SIDEBAR NAVIGATION */}
             <aside className="hidden w-1/4 shrink-0 lg:block">
               <div className="sticky top-40 rounded-3xl border border-white/5 bg-white/[0.02] p-8 backdrop-blur-xl">
-                <h3 className="brand-font mb-8 text-xl font-bold uppercase tracking-widest text-white">
+                <h2 className="brand-font mb-8 text-xl font-bold uppercase tracking-widest text-white">
                   Contents
-                </h3>
-                <nav className="flex flex-col gap-5 text-sm uppercase tracking-wider text-slate-400">
+                </h2>
+                <nav aria-label="Privacy policy sections" className="flex flex-col gap-5 text-sm uppercase tracking-wider text-slate-400">
                   <a href="#intro" className="transition hover:text-cyan-400">1. Introduction</a>
                   <a href="#collection" className="transition hover:text-cyan-400">2. Information Collection</a>
                   <a href="#usage" className="transition hover:text-cyan-400">3. How We Use Info</a>
@@ -72,7 +79,7 @@ export default function PrivacyPolicy() {
                   </p>
                   
                   <div className="my-10 rounded-2xl bg-white/[0.03] p-8 border border-white/5 md:p-10">
-                    <h4 className="mb-6 text-sm font-semibold uppercase tracking-widest text-cyan-500">Company Details</h4>
+                    <h3 className="mb-6 text-sm font-semibold uppercase tracking-widest text-cyan-500">Company Details</h3>
                     <p className="text-xl font-medium text-white">OneLight Interactive</p>
                     <p className="mt-4 text-slate-400">
                       AP B11 1ER ETAGE IMMEUBLE SALMA AV HABIB BOURGUIBA<br />
@@ -204,6 +211,7 @@ export default function PrivacyPolicy() {
                     <p className="mb-6 text-slate-300">The limited personal data we may hold may be shared only:</p>
                     <ul className="ml-4 space-y-4 text-slate-400">
                       <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-1.5 before:rounded-full before:bg-white/30">with service providers (such as Firebase) for secure storage and processing;</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-1.5 before:rounded-full before:bg-white/30">when you play co-op, with Unity Multiplayer Services and the other player in your session, as described in <a href="#coop" className="text-cyan-400 transition hover:text-cyan-300">section 5.2</a>;</li>
                       <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-1.5 before:rounded-full before:bg-white/30">where required by law or legal process;</li>
                       <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-1.5 before:w-1.5 before:rounded-full before:bg-white/30">where necessary to protect our rights or users.</li>
                     </ul>
@@ -249,16 +257,29 @@ export default function PrivacyPolicy() {
                     <p className="font-medium text-slate-400">Where these platforms collect data through features used by the Game on our behalf, we take responsibility for that data as described in this Policy. Each platform also acts as a separate, independent controller for the data it processes for its own purposes, under its own privacy policy.</p>
                   </div>
 
+                  <div id="coop" className="scroll-mt-40">
+                    <h3 className="mb-6 text-2xl font-semibold text-white">5.2 Co-op Multiplayer</h3>
+                    <p className="mb-6">When you play co-op, the Game connects you with the other player through <strong className="font-medium text-white">Unity Multiplayer Services</strong> (Unity Technologies), which runs the session.</p>
+                    <ul className="ml-4 space-y-4">
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">Unity creates an anonymous player ID for your device so it can sign in to the service.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">Your Meta display name and your Meta user ID for this app are sent to the other player in your session, so they can see who they are playing with and so their block list works. Your head and hand positions and your in-game actions are also shared with them while you play.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">Unity&apos;s servers pass this data between the two players and, like any internet service, process your IP address to do so. See <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-cyan-400 transition hover:text-cyan-300">Unity&apos;s privacy policy</a>.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">To let friends join, the Game tells Meta that you are in a joinable co-op session, together with the session&apos;s join code. Invites go through Meta&apos;s own invite screen; the Game does not read your friends list.</li>
+                      <li className="relative pl-8 before:absolute before:left-0 before:top-2.5 before:h-2 before:w-2 before:rounded-full before:bg-cyan-500">The Game checks your Meta block list on your headset only, to keep you out of sessions with people you have blocked. It is not stored or sent anywhere.</li>
+                    </ul>
+                    <p className="mt-8 rounded-xl border border-white/5 bg-white/[0.02] p-6 text-sm text-slate-400 md:text-base">We do not store any of this data on our own servers, and it is only used while a session is running. There is no voice or text chat. Co-op is not available to accounts under 13.</p>
+                  </div>
+
                   <div>
-                    <h3 className="mb-6 text-2xl font-semibold text-white">5.2 Cookies and Website Technologies</h3>
+                    <h3 className="mb-6 text-2xl font-semibold text-white">5.3 Cookies and Website Technologies</h3>
                     <p className="mb-4">Our website may use cookies or similar technologies to ensure proper functionality and improve user experience.</p>
                     <p>You can manage or disable cookies through your browser settings.</p>
                   </div>
 
                   <div>
-                    <h3 className="mb-6 text-2xl font-semibold text-white">5.3 Children</h3>
+                    <h3 className="mb-6 text-2xl font-semibold text-white">5.4 Children</h3>
                     <p className="mb-4 font-medium text-white">Cleaning Simulator is suitable for a general audience.</p>
-                    <p className="mb-6">Where personal data is collected (such as through email subscriptions or contact forms), children under 13 should only provide such information with the consent of a parent or guardian.</p>
+                    <p className="mb-6">Where personal data is collected (such as through email subscriptions or contact forms), children under 13 should only provide such information with the consent of a parent or guardian. Co-op multiplayer is not available to accounts under 13.</p>
                     <p className="rounded-xl border border-white/5 bg-white/[0.02] p-6 text-sm text-slate-400 md:text-base">If we become aware that personal data has been provided without appropriate consent, we will delete it.</p>
                   </div>
                 </div>
